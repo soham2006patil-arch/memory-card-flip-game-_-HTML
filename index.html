@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Memory Flip Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="screen start-screen active glass">
+    <h1>Memory Flip Game</h1>
+    <button id="startBtn">Start Game</button>
+</section>
+
+<section class="screen game-screen glass">
+
+    <header class="game-header">
+        <div class="score">Score: <span id="score">0</span></div>
+        <div class="timer">Time: <span id="time">60</span>s</div>
+        <button id="restartBtn">Restart</button>
+    </header>
+
+    <div class="game-board" id="board"></div>
+</section>
+
+<section class="screen over-screen glass">
+    <h2>Game Over</h2>
+    <p>Your Score: <span id="finalScore"></span></p>
+    <button id="playAgain">Play Again</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
